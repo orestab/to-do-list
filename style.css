@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at center, #c300ff 0%, #0004ff 100%);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.main-container {
+  height: 500px;
+  width: 650px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  /*центрування*/
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.name-container {
+  height: 80px;
+  width: 645px;
+  margin: 5px auto;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  /*центрування*/
+  text-align: center;
+}
+
+.filling-container {
+  height: 370px;
+  width: 640px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  /*центрування*/
+  text-align: center;
+  margin: 20px auto;
+}
+
+.input {
+  height: 50px;
+  width: 250px;
+  font-size: 15px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  /*центрування*/
+  text-align: center;
+  margin: 20px auto;
+}
+
+.input::placeholder {
+  color: rgb(61, 61, 63);
+  font-size: 15px;
+}
+
+.main-button {
+  height: 50px;
+  width: 60px;
+  font-size: 15px;
+  border-radius: 20px;
+  transition: filter 0.4s ease;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  /*центрування*/
+  text-align: center;
+  margin: 20px 10px;
+}
+
+.main-button:hover {
+  filter: brightness(60%);
+}
+
+.to-do-container {
+  height: 240px;
+  width: 450px;
+  margin-top: 30px;
+  overflow-y: auto;
+  font-size: 15px;
+  border-radius: 20px;
+  transition: filter 0.4s ease;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  /*центрування*/
+  text-align: center;
+  margin: 20px auto;
+}
+
+.ul-container li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.ul-container button {
+  margin-right: 20px;
+  display: flex;
+  border-radius: 20px;
+  transition: filter 0.4s ease;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    inset 0 6px 10px rgba(255, 255, 255, 0.25),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.15);
+  transition: filter 0.4s ease;
+}
+
+.ul-container button:hover {
+  filter: brightness(60%);
+  background-color: #b30c0c;
+}
