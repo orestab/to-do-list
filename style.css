@@ -161,3 +161,50 @@ body {
   filter: brightness(60%);
   background-color: #b30c0c;
 }
+
+@media (max-width: 700px) {
+  .main-container {
+    width: 90%;
+    height: auto;
+    min-height: 500px;
+    padding-bottom: 20px;
+  }
+
+  .name-container {
+    width: 95%;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .filling-container {
+    width: 95%;
+    height: auto;
+    min-height: 300px;
+    padding: 15px 0;
+  }
+
+  .input {
+    width: 60%;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  .main-button {
+    width: 25%;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  .to-do-container {
+    width: 90%;
+    margin-top: 15px;
+  }
+
+  .ul-container {
+    padding: 0 10px;
+  }
+
+  .ul-container li {
+    font-size: 14px;
+  }
+}
